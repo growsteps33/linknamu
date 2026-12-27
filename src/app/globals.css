@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+@theme {
+  --color-forest: #1f3d2e;
+  --color-leaf: #2f6b4f;
+  --color-cream: #f3ead8;
+  --font-sans: "Pretendard", "Apple SD Gothic Neo", "Noto Sans KR", system-ui, sans-serif;
+}
+
+body {
+  background: radial-gradient(120% 80% at 50% 0%, var(--color-leaf) 0%, var(--color-forest) 70%);
+  background-attachment: fixed;
+  color: var(--color-cream);
+  font-family: var(--font-sans);
+}
